@@ -1,0 +1,1 @@
+{"description":"Autonomous Solana pool-liquidity drift agent powered by CoinGecko API","engines":{"node":">=18"},"name":"driftsentinel","private":true,"scripts":{"demo":"node src/agent.mjs --sample examples/sample.json --out report","start":"node src/agent.mjs","test":"node --test"},"type":"module","version":"0.1.0"}

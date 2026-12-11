@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DriftSentinel — Solana pool liquidity drift agent</title>
+<style>body{font-family:system-ui,sans-serif;background:#0b1020;color:#e8ecf8;margin:0;padding:24px}main{max-width:860px;margin:auto}
+.card{background:#151c33;border:1px solid #2a3557;border-radius:14px;padding:18px;margin:16px 0}.mint{font-family:monospace;word-break:break-all;color:#9fb0d8}
+.v{font-size:.8em;padding:2px 8px;border-radius:99px;background:#24305a}.FRAGILE,.AVOID{background:#5a2430}.WATCH{background:#5a4a24}.src{color:#8b98bd;font-size:.85em}</style></head>
+<body><main><h1>🛰️ DriftSentinel</h1><p>Autonomous Solana pool-liquidity drift agent. Every number traceable to CoinGecko API data; mint verified via Solana RPC. Read-only — never signs, never moves funds.</p>
+
+  <section class="card">
+    <h2>BONK (example) <span class="v WATCH">WATCH 75/100</span></h2>
+    <p class="mint">DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263</p>
+    <ul>
+      <li>Total reserve <b>$5,100,000</b> · 2 pool(s) · 24h volume $2,100,000</li>
+      <li>Top-pool concentration 82.4% · churn 0.41x · FDV/reserve 176.5x</li>
+      <li>On-chain supply 88000000000000 (decimals 5)</li>
+      <li>⚑ high FDV_RESERVE_GAP — FDV is 176.5x total reserve</li>
+      
+    </ul>
+    <p class="src">SAMPLE FIXTURE (offline demo, not live data) · 2026-12-11T08:03:53.223Z</p>
+  </section>
+
+  <section class="card">
+    <h2>Sample thin token <span class="v AVOID">AVOID 14/100</span></h2>
+    <p class="mint">SAMPLEthin1111111111111111111111111111111</p>
+    <ul>
+      <li>Total reserve <b>$4,200</b> · 1 pool(s) · 24h volume $26,000</li>
+      <li>Top-pool concentration 100.0% · churn 6.19x · FDV/reserve 571.4x</li>
+      <li>On-chain supply 1000000000 (decimals 6)</li>
+      <li>⚑ high THIN_RESERVE — total reserve $4200.00 &lt; $10000</li><li>⚑ medium POOL_CONCENTRATION — top pool holds 100.0% of reserve</li><li>⚑ medium HIGH_CHURN — 24h volume is 6.19x total reserve</li><li>⚑ high FDV_RESERVE_GAP — FDV is 571.4x total reserve</li><li>⚑ medium SHARP_MOVE_THIN_BOOK — top pool moved 88.0% in 24h on $4200.00 reserve</li>
+      
+    </ul>
+    <p class="src">SAMPLE FIXTURE (offline demo, not live data) · 2026-12-11T08:03:53.278Z</p>
+  </section><p class="src">Data by CoinGecko. Not financial advice.</p></main></body></html>

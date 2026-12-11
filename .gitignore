@@ -1,0 +1,4 @@
+.env
+.driftsentinel-state.json
+
+*.mp4

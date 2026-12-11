@@ -1,0 +1,223 @@
+[
+  {
+    "label": "BONK live check",
+    "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "checkedAt": "2026-12-11T08:04:24.902Z",
+    "source": "CoinGecko API (onchain pools, network=solana) + Solana RPC getTokenSupply",
+    "mintInfo": {
+      "supplyUi": "87994253901690.61284",
+      "decimals": 5
+    },
+    "pools": [
+      {
+        "address": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+        "name": "Bonk / USDC",
+        "reserveUsd": 186031.915,
+        "volume24hUsd": 145878.461123025,
+        "priceChange24h": -3.16,
+        "fdvUsd": 162259996.110667,
+        "marketCapUsd": 162259996.110667,
+        "txns24h": 2232
+      },
+      {
+        "address": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+        "name": "Bonk / SOL",
+        "reserveUsd": 177662.8614,
+        "volume24hUsd": 168509.759793193,
+        "priceChange24h": -4.42,
+        "fdvUsd": 161107636.912685,
+        "marketCapUsd": 161107636.912685,
+        "txns24h": 7933
+      },
+      {
+        "address": "BqnpCdDLPV2pFdAaLnVidmn3G93RP2p5oRdGEY2sJGez",
+        "name": "Bonk / SOL",
+        "reserveUsd": 76647.3756,
+        "volume24hUsd": 263.0691119927,
+        "priceChange24h": -3.16,
+        "fdvUsd": 163724202.89674,
+        "marketCapUsd": 163724202.89674,
+        "txns24h": 103
+      },
+      {
+        "address": "5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J",
+        "name": "Bonk / USDC",
+        "reserveUsd": 56548.5375,
+        "volume24hUsd": 22996.76563242,
+        "priceChange24h": -2.86,
+        "fdvUsd": 161149492.171502,
+        "marketCapUsd": 161149492.171502,
+        "txns24h": 1231
+      },
+      {
+        "address": "3ne4mWqdYuNiYrYZC9TrA3FcfuFdErghH97vNPbjicr1",
+        "name": "Bonk / SOL",
+        "reserveUsd": 44129.2342,
+        "volume24hUsd": 3042.4529892278,
+        "priceChange24h": -4.52,
+        "fdvUsd": 161395939.878261,
+        "marketCapUsd": 161395939.878261,
+        "txns24h": 428
+      },
+      {
+        "address": "8QaXeHBrShJTdtN1rWCccBxpSVvKksQ2PCu5nufb2zbk",
+        "name": "Bonk / USDC",
+        "reserveUsd": 29452.4005,
+        "volume24hUsd": 842.5617297371,
+        "priceChange24h": -3.53,
+        "fdvUsd": 161257992.782321,
+        "marketCapUsd": 161257992.782321,
+        "txns24h": 392
+      },
+      {
+        "address": "AtcGozT6i1GR3wJAjVwRwmt7qbHqZrBUqKs2DcMAKoVe",
+        "name": "Bonk / SOL",
+        "reserveUsd": 29412.6311,
+        "volume24hUsd": 6170.5869490046,
+        "priceChange24h": -3.27,
+        "fdvUsd": 161516232.511051,
+        "marketCapUsd": 161516232.511051,
+        "txns24h": 90
+      },
+      {
+        "address": "G7mw1d83ismcQJKkzt62Ug4noXCjVhu3eV7U5EMgge6Z",
+        "name": "Bonk / USDC",
+        "reserveUsd": 18739.8573,
+        "volume24hUsd": 1096.9710504541,
+        "priceChange24h": -4.25,
+        "fdvUsd": 161162767.336622,
+        "marketCapUsd": 161162767.336622,
+        "txns24h": 524
+      },
+      {
+        "address": "GtKKKs3yaPdHbQd2aZS4SfWhy8zQ988BJGnKNndLxYsN",
+        "name": "Bonk / SOL 0.25%",
+        "reserveUsd": 18456.9518,
+        "volume24hUsd": 7770.4318474254,
+        "priceChange24h": -4.25,
+        "fdvUsd": 161864568.940391,
+        "marketCapUsd": 161864568.940391,
+        "txns24h": 530
+      },
+      {
+        "address": "278P6iwdEeX5tUFMGxmi2tii3EAho4iHzfiroKLKCQKj",
+        "name": "Bonk / SOL",
+        "reserveUsd": 11957.9557,
+        "volume24hUsd": 378.0451617522,
+        "priceChange24h": -4.19,
+        "fdvUsd": 161384970.162592,
+        "marketCapUsd": 161384970.162592,
+        "txns24h": 265
+      },
+      {
+        "address": "HVNwzt7Pxfu76KHCMQPTLuTCLTm6WnQ1esLv4eizseSv",
+        "name": "Bonk / SOL",
+        "reserveUsd": 10354.4557,
+        "volume24hUsd": 303.8507469594,
+        "priceChange24h": -4.24,
+        "fdvUsd": 161848158.627998,
+        "marketCapUsd": 161848158.627998,
+        "txns24h": 318
+      },
+      {
+        "address": "7eexH14UjhNxJe6zTT3f1Vb1E8iACsBMVaWheDEmxdT2",
+        "name": "Bonk / SOL",
+        "reserveUsd": 5288.0916,
+        "volume24hUsd": 3012.3095591907,
+        "priceChange24h": -3.65,
+        "fdvUsd": 162457897.651531,
+        "marketCapUsd": 162457897.651531,
+        "txns24h": 176
+      },
+      {
+        "address": "6oFWm7KPLfxnwMb3z5xwBoXNSPP3JJyirAPqPSiVcnsp",
+        "name": "Bonk / SOL",
+        "reserveUsd": 3799.8752,
+        "volume24hUsd": 4319.474060058,
+        "priceChange24h": -4.44,
+        "fdvUsd": 161301029.715973,
+        "marketCapUsd": 161301029.715973,
+        "txns24h": 1504
+      },
+      {
+        "address": "HFMZC7uNRTAZg32QcjP32MNYyWWvATe3kXdosKhRjP6i",
+        "name": "Conk / Bonk",
+        "reserveUsd": 2426.8284,
+        "volume24hUsd": 2028.2776827871,
+        "priceChange24h": 0.11,
+        "fdvUsd": 164782268.318855,
+        "marketCapUsd": 164782268.318855,
+        "txns24h": 31
+      },
+      {
+        "address": "JDVgo6KBPWrHBYVLa4jz7zYuee1wDoiSQfy8amu4cRfA",
+        "name": "BONKUJI / Bonk",
+        "reserveUsd": 2212.888,
+        "volume24hUsd": 1658.0060603557,
+        "priceChange24h": 0.03,
+        "fdvUsd": 165530862.740486,
+        "marketCapUsd": 165530862.740486,
+        "txns24h": 20
+      },
+      {
+        "address": "AmmNZevWA78jUrmrVQ1EM7u5in6uGKH2R84WUwzyfpU9",
+        "name": "MOONCAT / Bonk",
+        "reserveUsd": 2202.5251,
+        "volume24hUsd": 3315.4018215754,
+        "priceChange24h": 0.05,
+        "fdvUsd": 165391568.865913,
+        "marketCapUsd": 165391568.865913,
+        "txns24h": 20
+      },
+      {
+        "address": "3qvTewqL3uEmXiMFAa8PxPbXCDt2MUS3BQfsnoDW6fyr",
+        "name": "DOG / Bonk",
+        "reserveUsd": 2018.9127,
+        "volume24hUsd": 8481.6511839092,
+        "priceChange24h": -0.37,
+        "fdvUsd": 163613942.442142,
+        "marketCapUsd": 163613942.442142,
+        "txns24h": 254
+      },
+      {
+        "address": "FEg7kjRXRF8qRQ1Dt2v5PCSqDLW54vufkL46KwffaPsx",
+        "name": "BONK / Bonk",
+        "reserveUsd": 2017.737,
+        "volume24hUsd": 15280.0489433754,
+        "priceChange24h": -0.18,
+        "fdvUsd": 164342875.302695,
+        "marketCapUsd": 164342875.302695,
+        "txns24h": 470
+      },
+      {
+        "address": "74K1Vz4aQcnwSQG2HrM8imBQm5f2Mx6v8a3HnqGPBFjd",
+        "name": "Bonk / Bonk",
+        "reserveUsd": 1989.1486,
+        "volume24hUsd": 2101.4176949104,
+        "priceChange24h": 0.32,
+        "fdvUsd": 165185984.84814,
+        "marketCapUsd": 165185984.84814,
+        "txns24h": 57
+      },
+      {
+        "address": "4yq3CxytgUzWZogsZ3oTZRE3oFZU28RrshpMFatRCc96",
+        "name": "BONK / Bonk",
+        "reserveUsd": 1073.6025,
+        "volume24hUsd": 5442.9732173588,
+        "priceChange24h": 0.4,
+        "fdvUsd": 165038879.272888,
+        "marketCapUsd": 165038879.272888,
+        "txns24h": 140
+      }
+    ],
+    "totalReserveUsd": 682423.7849000001,
+    "totalVolume24hUsd": 402892.5163587121,
+    "concentration": 0.2726046763262515,
+    "churn": 0.5903846338206845,
+    "fdvReserve": 237.7701359492386,
+    "flags": [],
+    "score": 100,
+    "verdict": "STABLE",
+    "alerts": []
+  }
+]

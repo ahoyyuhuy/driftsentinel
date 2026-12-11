@@ -1,0 +1,106 @@
+[
+  {
+    "label": "BONK (example)",
+    "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "checkedAt": "2026-12-11T08:03:53.223Z",
+    "source": "SAMPLE FIXTURE (offline demo, not live data)",
+    "mintInfo": {
+      "decimals": 5,
+      "supplyUi": "88000000000000"
+    },
+    "pools": [
+      {
+        "address": "sample-pool-1",
+        "name": "BONK / SOL",
+        "reserveUsd": 4200000,
+        "volume24hUsd": 1800000,
+        "priceChange24h": 3.2,
+        "fdvUsd": 900000000,
+        "marketCapUsd": 0,
+        "txns24h": 7800
+      },
+      {
+        "address": "sample-pool-2",
+        "name": "BONK / USDC",
+        "reserveUsd": 900000,
+        "volume24hUsd": 300000,
+        "priceChange24h": 3,
+        "fdvUsd": 900000000,
+        "marketCapUsd": 0,
+        "txns24h": 1750
+      }
+    ],
+    "totalReserveUsd": 5100000,
+    "totalVolume24hUsd": 2100000,
+    "concentration": 0.8235294117647058,
+    "churn": 0.4117647058823529,
+    "fdvReserve": 176.47058823529412,
+    "flags": [
+      {
+        "level": "high",
+        "code": "FDV_RESERVE_GAP",
+        "evidence": "FDV is 176.5x total reserve"
+      }
+    ],
+    "score": 75,
+    "verdict": "WATCH",
+    "alerts": []
+  },
+  {
+    "label": "Sample thin token",
+    "mint": "SAMPLEthin1111111111111111111111111111111",
+    "checkedAt": "2026-12-11T08:03:53.278Z",
+    "source": "SAMPLE FIXTURE (offline demo, not live data)",
+    "mintInfo": {
+      "decimals": 6,
+      "supplyUi": "1000000000"
+    },
+    "pools": [
+      {
+        "address": "sample-pool-3",
+        "name": "THIN / SOL",
+        "reserveUsd": 4200,
+        "volume24hUsd": 26000,
+        "priceChange24h": 88,
+        "fdvUsd": 2400000,
+        "marketCapUsd": 0,
+        "txns24h": 250
+      }
+    ],
+    "totalReserveUsd": 4200,
+    "totalVolume24hUsd": 26000,
+    "concentration": 1,
+    "churn": 6.190476190476191,
+    "fdvReserve": 571.4285714285714,
+    "flags": [
+      {
+        "level": "high",
+        "code": "THIN_RESERVE",
+        "evidence": "total reserve $4200.00 < $10000"
+      },
+      {
+        "level": "medium",
+        "code": "POOL_CONCENTRATION",
+        "evidence": "top pool holds 100.0% of reserve"
+      },
+      {
+        "level": "medium",
+        "code": "HIGH_CHURN",
+        "evidence": "24h volume is 6.19x total reserve"
+      },
+      {
+        "level": "high",
+        "code": "FDV_RESERVE_GAP",
+        "evidence": "FDV is 571.4x total reserve"
+      },
+      {
+        "level": "medium",
+        "code": "SHARP_MOVE_THIN_BOOK",
+        "evidence": "top pool moved 88.0% in 24h on $4200.00 reserve"
+      }
+    ],
+    "score": 14,
+    "verdict": "AVOID",
+    "alerts": []
+  }
+]
